@@ -20,7 +20,6 @@ class AppMobile extends StatelessWidget {
         LoginScreen.routeName: (_) => const LoginScreen(),
         HomeScreen.routeName: (_) => const HomeScreen(),
         CartScreen.routeName: (_) => const CartScreen(),
-        ProfileScreen.routeName: (_) => const ProfileScreen(),
       },
       onGenerateRoute: (settings) {
         if (settings.name == ProductDetailScreen.routeName) {
