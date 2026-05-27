@@ -1,6 +1,9 @@
 import 'package:flutter/material.dart';
 import 'screens/home_screen.dart';
 import 'screens/login_screen.dart';
+import 'screens/cart_screen.dart';
+import 'screens/profile_screen.dart';
+import 'screens/product_detail_screen.dart';
 import 'theme/app_theme.dart';
 
 class AppMobile extends StatelessWidget {
@@ -16,6 +19,17 @@ class AppMobile extends StatelessWidget {
       routes: {
         LoginScreen.routeName: (_) => const LoginScreen(),
         HomeScreen.routeName: (_) => const HomeScreen(),
+        CartScreen.routeName: (_) => const CartScreen(),
+        ProfileScreen.routeName: (_) => const ProfileScreen(),
+      },
+      onGenerateRoute: (settings) {
+        if (settings.name == ProductDetailScreen.routeName) {
+          final product = settings.arguments as dynamic;
+          return MaterialPageRoute(
+            builder: (_) => ProductDetailScreen(product: product),
+          );
+        }
+        return null;
       },
     );
   }
