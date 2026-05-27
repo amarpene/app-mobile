@@ -1,13 +1,7 @@
-import 'package:flutter/material.dart';
+﻿import 'package:flutter/material.dart';
+import 'src/app.dart';
+export 'src/app.dart';
 
 void main() {
-  runApp(
-    const MaterialApp(
-      title: 'E-Shop Mobile',
-      debugShowCheckedModeBanner: false,
-      home: Scaffold(
-        body: Center(child: Text('E-Shop Mobile')),
-      ),
-    ),
-  );
+  runApp(const AppMobile());
 }
